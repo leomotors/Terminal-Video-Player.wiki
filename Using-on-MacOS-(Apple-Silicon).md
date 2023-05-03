@@ -17,4 +17,4 @@ set(CMAKE_CXX_FLAGS "-Wall -Wextra -Wno-unused-result -Wno-unused-variable -O3 -
 ```
 (Remove -fconcepts)
 
-Make sure to use clang
+Make sure to use clang, gcc may have problem with arm64
