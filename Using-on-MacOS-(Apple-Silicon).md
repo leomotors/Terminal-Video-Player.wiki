@@ -18,3 +18,6 @@ set(CMAKE_CXX_FLAGS "-Wall -Wextra -Wno-unused-result -Wno-unused-variable -O3 -
 (Remove -fconcepts)
 
 Make sure to use clang, gcc may have problem with arm64
+
+## Useful link
+- Fix linker failed: https://apple.stackexchange.com/questions/414622/installing-a-c-c-library-with-homebrew-on-m1-macs
